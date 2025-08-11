@@ -2,44 +2,44 @@
 export default {
   bootstrap: () => import('./main.server.mjs').then(m => m.default),
   inlineCriticalCss: true,
-  baseHref: './',
+  baseHref: '/Start-Framework/',
   locale: undefined,
   routes: [
   {
     "renderMode": 2,
-    "redirectTo": "/home",
-    "route": "/"
+    "redirectTo": "/Start-Framework/home",
+    "route": "/Start-Framework"
   },
   {
     "renderMode": 2,
-    "route": "/home"
+    "route": "/Start-Framework/home"
   },
   {
     "renderMode": 2,
-    "route": "/about"
+    "route": "/Start-Framework/about"
   },
   {
     "renderMode": 2,
-    "route": "/portfolio"
+    "route": "/Start-Framework/portfolio"
   },
   {
     "renderMode": 2,
-    "route": "/contact"
+    "route": "/Start-Framework/contact"
   },
   {
     "renderMode": 2,
-    "redirectTo": "/home",
-    "route": "/**"
+    "redirectTo": "/Start-Framework/home",
+    "route": "/Start-Framework/**"
   }
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    'index.csr.html': {size: 5354, hash: '11e71277b5365c0c0906759a7ede79d2daa974228f6a53419f5540b977a616ee', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
-    'index.server.html': {size: 996, hash: '50e5eeea24c99b5d0a94da5068e7ff1b91434343b3ede3829ab93093b5291536', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
-    'portfolio/index.html': {size: 25257, hash: '2c407153b8a916d5f1b53b0f2bc134e216b87c861bc7d27cf56c6cdba4595777', text: () => import('./assets-chunks/portfolio_index_html.mjs').then(m => m.default)},
-    'about/index.html': {size: 20989, hash: '62968d142ab5078f90ce668fd81489b86d5d8b30c2e1017593852a5a04aaba82', text: () => import('./assets-chunks/about_index_html.mjs').then(m => m.default)},
-    'home/index.html': {size: 20625, hash: '472c281d84ce498df5c7edf74acc0dab73e61ac150c97cf0d5b382cf3196ef14', text: () => import('./assets-chunks/home_index_html.mjs').then(m => m.default)},
-    'contact/index.html': {size: 29408, hash: '0eaec7db91a3816dd960768125632c20490a25e8731cbbd267ba0f6aab0d6a77', text: () => import('./assets-chunks/contact_index_html.mjs').then(m => m.default)},
+    'index.csr.html': {size: 5369, hash: 'e5119d0dd02e93a331ea9fb6a5fa6fee02efdeeab4b15372f65bdb01efe549ec', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
+    'index.server.html': {size: 1011, hash: '85dff0b5882d0a0c4a8634786af1c9763ef3ad671136274939602bf52ea6e9e2', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
+    'portfolio/index.html': {size: 25332, hash: 'ee29a17dfe9035510e5ad545895189b06107ea8abe961b51f821836f9fa65ab0', text: () => import('./assets-chunks/portfolio_index_html.mjs').then(m => m.default)},
+    'home/index.html': {size: 20700, hash: '7ebf2aa11a83c5d62d2274ebff0411001eed67019527ecde6692ed21d206ff48', text: () => import('./assets-chunks/home_index_html.mjs').then(m => m.default)},
+    'about/index.html': {size: 21064, hash: '0724832b5fb26856356e464b84c4d1e906e34186436be92c8c315361d83ce25a', text: () => import('./assets-chunks/about_index_html.mjs').then(m => m.default)},
+    'contact/index.html': {size: 29483, hash: '4456344aa0167224fb5a146f7200ba5cb8807f1a18a8722b1270a34ab1c199a2', text: () => import('./assets-chunks/contact_index_html.mjs').then(m => m.default)},
     'styles-EW64SL7M.css': {size: 305028, hash: 'gq1+lgz52NQ', text: () => import('./assets-chunks/styles-EW64SL7M_css.mjs').then(m => m.default)}
   },
 };

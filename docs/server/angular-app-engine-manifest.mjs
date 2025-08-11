@@ -1,6 +1,6 @@
 
 export default {
-  basePath: '.',
+  basePath: '/Start-Framework',
   supportedLocales: {
   "en-US": ""
 },
