@@ -1,0 +1,19 @@
+.bg-color {
+  background: #2c3e50 !important;
+}
+.nav-link,
+.navbar-brand {
+  width: fit-content;
+  color: #f0f8ff !important;
+  transition: all 0.3s ease;
+}
+.navbar {
+  z-index: 1000;
+}
+.nav-link:focus , .nav-link.active {
+  width: fit-content;
+  background-color: #1abc9ce6 !important;
+  border-radius: 10px;
+  padding: 8px;
+}
+

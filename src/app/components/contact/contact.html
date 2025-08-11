@@ -1,0 +1,75 @@
+<section class="contact d-flex align-items-center flex-column h-auto p-5">
+    <div class="container pt-5 mt-5">
+        <h2 class="text-center fs-1 fw-bold text-black">CONTACT SECTION</h2>
+        <div class="d-flex justify-content-center align-items-center">
+            <div class="line me-3"></div>
+            <span class="text-black"><i class="fa-solid fa-star"></i></span>
+            <div class="line ms-3"></div>
+        </div>
+        
+        <form class="form w-50 mx-auto row g-4 p-4" action="#" method="POST">
+            <div class="col-12">
+                <div class="form-floating">
+                    <input
+                        type="text"
+                        class="form-control border-0 border-bottom py-3 "
+                        id="userName"
+                        name="userName"
+                        placeholder="Your Name"
+                        required
+                    />
+                    <label for="userName">Your Name :</label>
+                </div>
+            </div>
+            
+            <div class="col-12">
+                <div class="form-floating">
+                    <input
+                        type="email"
+                        class="form-control border-0 border-bottom py-3"
+                        id="userEmail"
+                        name="userEmail"
+                        placeholder="Email Address"
+                        required
+                    />
+                    <label for="userEmail">Email Address :</label>
+                </div>
+            </div>
+            
+            <div class="col-12">
+                <div class="form-floating">
+                    <input
+                        type="tel"
+                        class="form-control border-0 border-bottom py-3"
+                        id="userPhone"
+                        name="userPhone"
+                        placeholder="Phone Number"
+                        required
+                    />
+                    <label for="userPhone">Phone Number :</label>
+                </div>
+            </div>
+            
+            <div class="col-12">
+                <div class="form-floating">
+                    <textarea
+                        class="form-control border-0 border-bottom py-3 "
+                        id="userMessage"
+                        name="userMessage"
+                        placeholder="Your Message"
+                        style="height: 120px; resize: none;"
+                        required
+                    ></textarea>
+                    <label for="userMessage">Your Message :</label>
+                </div>
+            </div>
+            
+            <div class="col-12 text-center">
+                <button type="submit" class="btn btn-success">
+                    <i class="fas fa-paper-plane me-2"></i>
+                    Send Message
+                </button>
+            </div>
+        </form>
+    </div>
+</section>

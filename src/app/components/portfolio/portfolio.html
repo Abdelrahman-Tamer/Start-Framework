@@ -1,0 +1,85 @@
+<section class="portfolio d-flex align-items-center flex-column h-auto p-5">
+    <div class="container pt-5 mt-3">
+        <div class="pt-3">
+            <h2 class="text-black text-center fw-bold fs-1">PORTFOLIO COMPONENT</h2>
+            <div class="d-flex justify-content-center align-items-center">
+                <div class="line me-3"></div>
+                <span class="text-black"><i class="fa-solid fa-star"></i></span>
+                <div class="line ms-3"></div>
+            </div>
+
+            <div class="row g-5 p-2 z-0">
+                <div class="col-md-4 col-lg-4">
+                    <div class="rounded-3 overflow-hidden position-relative portfolio-item"
+                        (click)="openModal('./images/imgi_1_poert1.png')">
+                        <img src="./images/imgi_1_poert1.png" alt="" class="img-fluid rounded-3">
+                        <div
+                            class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                            <i class="text-white fa-solid fa-plus fa-6x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <div class="rounded-3 overflow-hidden position-relative portfolio-item"
+                        (click)="openModal('./images/imgi_2_port2.png')">
+                        <img src="./images/imgi_2_port2.png" alt="" class="img-fluid rounded-3">
+                        <div
+                            class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                            <i class="text-white fa-solid fa-plus fa-6x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <div class="rounded-3 overflow-hidden position-relative portfolio-item"
+                        (click)="openModal('./images/imgi_3_port3.png')">
+                        <img src="./images/imgi_3_port3.png" alt="" class="img-fluid rounded-3">
+                        <div
+                            class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                            <i class="text-white fa-solid fa-plus fa-6x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <div class="rounded-3 overflow-hidden position-relative portfolio-item"
+                        (click)="openModal('./images/imgi_1_poert1.png')">
+                        <img src="./images/imgi_1_poert1.png" alt="" class="img-fluid rounded-3">
+                        <div
+                            class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                            <i class="text-white fa-solid fa-plus fa-6x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <div class="rounded-3 overflow-hidden position-relative portfolio-item"
+                        (click)="openModal('./images/imgi_2_port2.png')">
+                        <img src="./images/imgi_2_port2.png" alt="" class="img-fluid rounded-3">
+                        <div
+                            class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                            <i class="text-white fa-solid fa-plus fa-6x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <div class="rounded-3 overflow-hidden position-relative portfolio-item"
+                        (click)="openModal('./images/imgi_3_port3.png')">
+                        <img src="./images/imgi_3_port3.png" alt="" class="img-fluid rounded-3">
+                        <div
+                            class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                            <i class="text-white fa-solid fa-plus fa-6x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Image Modal -->
+<div class="modal-overlay" *ngIf="isModalOpen" (click)="closeModal()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+        <button class="modal-close" (click)="closeModal()">
+            <i class="fa-solid fa-times"></i>
+        </button>
+        <img [src]="selectedImage" alt="Portfolio Image" class="modal-image">
+    </div>
+</div>

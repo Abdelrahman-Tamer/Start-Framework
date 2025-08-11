@@ -1,0 +1,20 @@
+.bg-color {
+  background: #2c3e50 !important;
+}
+
+.bg-color2 {
+  background-color: #1a252f !important;
+}
+
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  background-color: white;
+  color: #000;
+
+  i {
+    color: #000;
+  }
+}

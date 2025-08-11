@@ -1,0 +1,19 @@
+.bg-color {
+    background-color: #1abc9c;
+}
+
+.image {
+    width: 250px;
+    height: 250px;
+}
+
+.about {
+    height: 80vh !important;
+    margin-top: 100px !important;
+}
+
+.line{
+    width: 80px;
+    height: 4px;
+    background-color: white;
+}
