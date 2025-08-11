@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/Start-Framework": {},
+    "/Start-Framework/about": {},
+    "/Start-Framework/contact": {},
+    "/Start-Framework/home": {},
+    "/Start-Framework/portfolio": {}
+  }
+}
